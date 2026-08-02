@@ -1,0 +1,47 @@
+{
+  "name": "no-paas",
+  "owner": {
+    "name": "Bozeman Pass, Inc.",
+    "url": "https://github.com/bozemanpass"
+  },
+  "description": "Skills for deploying software on plain VMs and clusters you control — no PaaS required",
+  "plugins": [
+    {
+      "name": "bpi-stack",
+      "source": {
+        "source": "github",
+        "repo": "bozemanpass/stack"
+      },
+      "description": "Package multi-container systems as BPI stacks and deploy them to Docker Compose or Kubernetes with the stack CLI",
+      "category": "deployment",
+      "tags": ["docker", "docker-compose", "kubernetes", "deployment"]
+    },
+    {
+      "name": "bpi-machine",
+      "source": {
+        "source": "github",
+        "repo": "stirlingbridge/machine"
+      },
+      "description": "Create and manage VMs on DigitalOcean and Vultr with the machine CLI",
+      "category": "deployment",
+      "tags": ["vm", "digitalocean", "vultr", "provisioning"]
+    },
+    {
+      "name": "machine-provisioning",
+      "source": {
+        "source": "github",
+        "repo": "stirlingbridge/machine-provisioning"
+      },
+      "description": "Compose provisioning scripts that turn a fresh VM into a Docker host or a single-node k8s cluster ready for stack deployments",
+      "category": "deployment",
+      "tags": ["cloud-init", "k3s", "kubernetes", "provisioning"]
+    },
+    {
+      "name": "no-paas-toolchain",
+      "source": "./plugins/toolchain",
+      "description": "End-to-end journeys using stack, machine, and machine-provisioning together: laptop to public VM, compose or single-node k8s",
+      "category": "deployment",
+      "tags": ["deployment", "self-hosted", "kubernetes", "journey"]
+    }
+  ]
+}

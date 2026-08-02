@@ -1,0 +1,10 @@
+{
+  "name": "no-paas-toolchain",
+  "displayName": "No-PaaS Toolchain",
+  "description": "End-to-end journeys across the BPI toolchain: package an app with stack, create a VM with machine, configure it with machine-provisioning, deploy — compose or single-node k8s",
+  "author": {
+    "name": "Bozeman Pass, Inc.",
+    "url": "https://github.com/bozemanpass"
+  },
+  "keywords": ["deployment", "vm", "kubernetes", "docker-compose", "self-hosted"]
+}
