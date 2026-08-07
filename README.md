@@ -13,7 +13,7 @@ belong to the toolchain rather than to any single tool.
 ```
 /plugin marketplace add bozemanpass/no-paas
 /plugin install bpi-stack@no-paas
-/plugin install bpi-machine@no-paas
+/plugin install stirlingbridge-machine@no-paas
 /plugin install machine-provisioning@no-paas
 /plugin install no-paas-toolchain@no-paas
 ```
@@ -23,7 +23,7 @@ belong to the toolchain rather than to any single tool.
 | Plugin | Source | What it does |
 | --- | --- | --- |
 | `bpi-stack` | [bozemanpass/stack](https://github.com/bozemanpass/stack) | Package multi-container systems as BPI stacks; deploy to Docker Compose or Kubernetes. |
-| `bpi-machine` | [stirlingbridge/machine](https://github.com/stirlingbridge/machine) | Create and manage VMs on DigitalOcean and Vultr. |
+| `stirlingbridge-machine` | [stirlingbridge/machine](https://github.com/stirlingbridge/machine) | Create and manage cloud VMs on DigitalOcean, Vultr, and Google Cloud Platform. |
 | `machine-provisioning` | [stirlingbridge/machine-provisioning](https://github.com/stirlingbridge/machine-provisioning) | Provisioning scripts turning a fresh VM into a Docker host or single-node k8s cluster. |
 | `no-paas-toolchain` | [this repo](plugins/toolchain) | The end-to-end journeys: sequencing, artifact handoffs, and checkpoints across all three tools. |
 

@@ -17,12 +17,12 @@
       "tags": ["docker", "docker-compose", "kubernetes", "deployment"]
     },
     {
-      "name": "bpi-machine",
+      "name": "stirlingbridge-machine",
       "source": {
         "source": "github",
         "repo": "stirlingbridge/machine"
       },
-      "description": "Create and manage VMs on DigitalOcean and Vultr with the machine CLI",
+      "description": "Create and manage cloud VMs on DigitalOcean, Vultr, and Google Cloud Platform with the machine CLI",
       "category": "deployment",
       "tags": ["vm", "digitalocean", "vultr", "provisioning"]
     },
